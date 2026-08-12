@@ -1,5 +1,5 @@
-# CALCULADORA-PB
-Angel Payares 6902420033
+//#CALCULADORA-PB
+//Angel Payares 6902420033
 #include <iostream>
 
 using namespace std;
